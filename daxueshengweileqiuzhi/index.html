@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大学生为了求职_大学毕业生求职规划_大学生求职技能提升</title>
+<meta name="description" content="大学生为了求职，需要从大一就规划职业方向、积累实习经验、打磨简历与面试能力。本站提供大学生求职规划、简历优化、实习推荐与技能提升的实用指南。">
+<meta name="keywords" content="大学生为了求职,大学毕业生求职,求职规划,简历优化,实习推荐,面试技巧">
+<meta name="author" content="职途启航">
+<meta property="og:title" content="大学生为了求职_大学毕业生求职规划_大学生求职技能提升">
+<meta property="og:description" content="大学生为了求职，从职业规划、实习积累到简历面试，系统化提升求职竞争力。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhitouqihang.cn/">
+<style>
+:root{
+  --brand:#1f5c8b;
+  --brand-dark:#164466;
+  --brand-light:#e7f0f7;
+  --accent:#e8792a;
+  --accent-soft:#fdf0e5;
+  --ink:#1e2a33;
+  --ink-soft:#556673;
+  --line:#d9e2ea;
+  --bg:#f5f8fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,92,139,.10);
+  --shadow-hover:0 14px 34px rgba(31,92,139,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;outline:none;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);color:var(--brand-dark);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip-link:focus{left:1rem;top:1rem;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.2rem;font-weight:800;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-dark) 0%,var(--brand) 58%,#3a7fb0 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,121,42,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;margin-bottom:.4em;}
+.hero-lead{font-size:clamp(1rem,1.7vw,1.15rem);color:#dbeeff;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(232,121,42,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,121,42,.45);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);
+  padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1.05rem;margin-bottom:.7rem;}
+.stat-list{list-style:none;margin:0;padding:0;display:grid;gap:.75rem;}
+.stat-list li{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed rgba(255,255,255,.25);padding-bottom:.5rem;font-size:.92rem;}
+.stat-list strong{font-size:1.3rem;color:#ffd8b0;}
+/* section */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0;}
+.sec-head{max-width:44em;margin-bottom:1.8rem;}
+.sec-head p{color:var(--ink-soft);}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;}
+/* cards grid */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d3e6;}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.25rem;font-weight:800;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4em;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0;}
+/* timeline */
+.timeline{display:grid;gap:1.1rem;}
+.tl-item{
+  background:var(--white);border-left:5px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.4rem;box-shadow:var(--shadow);
+}
+.tl-item span{display:inline-block;font-size:.78rem;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:.15rem .6rem;border-radius:999px;margin-bottom:.4rem;}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,92,139,.15);}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  font-size:.88rem;font-weight:600;cursor:pointer;transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem;}
+.no-result{display:none;padding:1.4rem;background:var(--accent-soft);border-radius:var(--radius);color:#8a4a12;font-weight:600;}
+/* job card */
+.job-card{display:flex;flex-direction:column;gap:.6rem;}
+.job-tag{display:inline-block;align-self:flex-start;font-size:.74rem;font-weight:800;padding:.16rem .6rem;border-radius:6px;background:var(--brand-light);color:var(--brand-dark);}
+.job-meta{font-size:.84rem;color:var(--ink-soft);}
+.job-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.5rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:10px;
+  padding:.4rem .8rem;font-size:.84rem;font-weight:700;cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#fdeaea;border-color:#e08a8a;color:#a32a2a;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+/* stats band */
+.band{background:var(--brand-dark);color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;}
+.band-grid strong{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:#ffcf9e;}
+.band-grid span{font-size:.9rem;color:#cfe4f4;}
+/* faq */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:800;transition:transform .2s;}
+.faq details[open] summary::after{content:"−";}
+.faq details p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;}
+/* footer */
+.site-footer{background:#122e45;color:#c9d8e6;padding:clamp(2rem,5vw,3.2rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;}
+.site-footer a{color:#a9c9e2;}
+.site-footer a:hover{color:#fff;}
+.footer-list{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fabc2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;}
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#122e45;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:all .25s;z-index:150;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,46,69,.55);display:none;place-items:center;padding:1rem;z-index:160;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow-hover);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);}
+.modal-close{float:right;border:none;background:var(--brand-light);color:var(--brand-dark);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700;}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .band-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.7rem .9rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .band-grid{grid-template-columns:1fr 1fr;}
+  h1{font-size:1.6rem;}
+}
+@media (max-width:420px){
+  .header-inner{padding:.55rem 0;}
+  .logo{font-size:1.05rem;}
+  .band-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"职途启航",
+  "alternateName":"大学生求职规划平台",
+  "url":"https://www.zhitouqihang.cn/",
+  "description":"专注大学生求职与大学毕业生求职规划的平台，提供职业方向测评、实习推荐、简历优化与面试技巧指导。",
+  "foundingDate":"2019-03-01",
+  "areaServed":"中国",
+  "knowsAbout":["大学生为了求职","大学毕业生求职","求职规划","简历优化","实习推荐","面试技巧"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"职途启航",
+  "url":"https://www.zhitouqihang.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhitouqihang.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="职途启航首页">
+      <span class="logo-mark" aria-hidden="true">职</span>
+      <span>职途启航</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#plan">求职规划</a></li>
+        <li><a href="#skills">能力提升</a></li>
+        <li><a href="#jobs">机会精选</a></li>
+        <li><a href="#resume">简历与面试</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">大学生求职 · 从校园到职场</p>
+        <h1 id="heroTitle">大学生为了求职，从现在开始规划每一步</h1>
+        <p class="hero-lead">每年都有数百万大学毕业生求职，真正拉开差距的从来不是临门一脚，而是提前一两年的准备。职途启航帮助大学生为了求职理清方向、补齐技能、积累实习，把模糊的"想找工作"变成清晰的行动路线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">查看精选机会</a>
+          <a class="btn btn-ghost" href="#plan">阅读求职规划</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="求职关键数据">
+        <h3>大学生求职关键节奏</h3>
+        <ul class="stat-list">
+          <li><span>秋招集中开启</span><strong>9 月</strong></li>
+          <li><span>建议启动实习规划</span><strong>大二</strong></li>
+          <li><span>简历打磨建议轮次</span><strong>3 轮</strong></li>
+          <li><span>面试复盘建议场次</span><strong>5 场</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="plan" aria-labelledby="planTitle">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">Path · 求职规划</p>
+        <h2 id="planTitle">大学生为了求职，需要一条清晰的四年路线</h2>
+        <p>很多同学直到大四才意识到时间不够用。实际上，大学生求职规划是一条贯穿学业的路线图：越早明确目标，越能用低成本的方式试错，等到毕业季就能从容应对。下面按学年拆解每个阶段该做的事。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span>大一 · 探索期</span>
+          <h3>建立职业认知，先搞清楚世界有哪些岗位</h3>
+          <p>大一不必急着锁定行业，重点是扩大信息来源。多参加专业导师交流、社团与职业体验活动，记录自己感兴趣的岗位名称与日常工作内容。这个阶段的求职准备成本最低，一次校园活动、一场线上分享都可能让你少走弯路。</p>
+        </article>
+        <article class="tl-item">
+          <span>大二 · 积累期</span>
+          <h3>开始接触真实项目，第一次实习尝试</h3>
+          <p>大学生为了求职，从大二开始就需要有"作品"意识。无论是课程实践、竞赛项目还是兼职运营，都可以沉淀为简历上的具体成果。此时可尝试寒暑假短期实习，哪怕岗位基础，也能帮助你理解职场节奏与协作方式。</p>
+        </article>
+        <article class="tl-item">
+          <span>大三 · 冲刺期</span>
+          <h3>锁定主攻方向，完成核心实习经历</h3>
+          <p>大三暑假是秋招前最关键的实习窗口。大学毕业生求职的竞争，在这一年就已经分出层次。建议聚焦一到两个目标行业，争取对口实习，并同步整理简历初稿，把每一段经历写成"做了什么、用什么方法、带来什么结果"。</p>
+        </article>
+        <article class="tl-item">
+          <span>大四 · 收获期</span>
+          <h3>系统投递、集中面试与 offer 决策</h3>
+          <p>秋招、补录与春招形成完整周期。此阶段要做的是节奏管理：列出目标企业与岗位清单，按截止时间倒排投递计划，每场面试后及时复盘。面对多个 offer 时，从成长空间、团队氛围与个人长期规划综合判断，而不是只看起薪。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skillsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">Skill · 能力提升</p>
+        <h2 id="skillsTitle">求职竞争力由哪些能力构成</h2>
+        <p>企业招聘大学生时，看的不是你会背多少知识点，而是能否解决问题。围绕大学生求职的核心能力，我们把准备重点归纳为四个方向，每个方向都有可执行的练习方式。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>结构化表达</h3>
+          <p>把复杂问题讲清楚，是面试与笔试中的高频能力。建议练习"结论先行"的表达方式：先用一句话给出判断，再用三条理由支撑。每天用三分钟复述一段新闻或一次项目，其效果会在面试中明显体现。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>数据分析意识</h3>
+          <p>无论是运营、市场还是研发岗位，用数据说话都是基本功。从表格统计、图表解读到简单的指标拆解，大学生求职者应能说明一个项目的关键指标与变化原因，让简历经历更有说服力。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>团队协作与沟通</h3>
+          <p>校园项目、社团经历都是素材。重点不是职务名称，而是你在协作中解决了什么分歧、如何推进进度。准备两到三个真实故事，说明你的角色和最终结果，面试官会更愿意相信你的能力。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">04</div>
+          <h3>行业认知与热情</h3>
+          <p>面试常见问题是"为什么选择我们这个行业"。提前关注行业新闻、阅读头部公司财报与产品更新，形成自己的观察和判断。真实的认知会让你的回答避开空泛的套话。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">05</div>
+          <h3>英语与工具技能</h3>
+          <p>多数岗位对英语阅读能力有隐性要求，办公软件与专业工具同样需要熟练。大学生求职时应至少掌握岗位描述中明确提到的工具，并在简历中写明掌握程度，避免在笔试环节掉链子。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">06</div>
+          <h3>心理韧性与时间管理</h3>
+          <p>求职期被拒绝是常态，合理分配课程、实习与投递时间同样重要。建立投递记录表，记录每家公司进度，把焦虑转化为可执行的下一步，是大学生为了求职必须练习的能力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs" aria-labelledby="jobsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">Opportunity · 机会精选</p>
+        <h2 id="jobsTitle">适合大学生求职的实习与校招方向</h2>
+        <p>下面整理了面向在校生与应届毕业生的常见方向，可输入关键词实时筛选。每个方向都标注了适合年级与准备要点，帮助你判断当前是否值得投入。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <input type="search" id="jobSearch" placeholder="输入岗位名称或技能关键词，如 运营、数据分析" aria-label="搜索求职机会">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="实习">实习</button>
+        <button class="chip" data-filter="校招">校招</button>
+        <button class="chip" data-filter="实践">实践</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共显示 6 条机会</p>
+      <div class="grid grid-3" id="jobGrid">
+        <article class="card job-card" data-type="实习" data-keywords="运营 内容 新媒体 实习">
+          <span class="job-tag">实习</span>
+          <h3>新媒体内容运营实习生</h3>
+          <p class="job-meta">适合年级：大二至大三 · 时长：3 个月以上</p>
+          <p>参与公众号与短视频内容的选题与发布，协助整理数据报表。适合希望积累作品集的文科与商科同学，是大学生求职中门槛较低、成长较快的切入口。</p>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" data-base="128">❤ 点赞 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-type="实习" data-keywords="数据分析 表格 实习 统计">
+          <span class="job-tag">实习</span>
+          <h3>数据分析实习生</h3>
+          <p class="job-meta">适合年级：大三 · 时长：4 个月以上</p>
+          <p>协助搭建日常数据看板，完成基础清洗与统计工作。需要掌握表格函数或基础查询语言，求职简历中应体现具体的数据处理案例与结论。</p>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" data-base="96">❤ 点赞 <span class="like-num">96</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-type="校招" data-keywords="产品 产品经理 校招 需求">
+          <span class="job-tag">校招</span>
+          <h3>产品助理（校招）</h3>
+          <p class="job-meta">适合年级：应届毕业生 · 城市：多地</p>
+          <p>参与需求整理、原型绘制与上线复盘。大学毕业生求职产品方向，需要有完整的项目思考：为什么做、怎么做、上线后如何衡量效果。</p>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" data-base="213">❤ 点赞 <span class="like-num">213</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-type="校招" data-keywords="人力资源 招聘 校招 沟通">
+          <span class="job-tag">校招</span>
+          <h3>人力资源专员（校招）</h3>
+          <p class="job-meta">适合年级：应届毕业生 · 城市：多地</p>
+          <p>负责校园招聘支持、简历初筛与面试安排。大学生为了求职进入人力方向，需要具备较强的沟通耐心与流程意识，实习经历是重要加分项。</p>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" data-base="74">❤ 点赞 <span class="like-num">74</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-type="实践" data-keywords="竞赛 项目 实践 团队">
+          <span class="job-tag">实践</span>
+          <h3>校园创新创业实践项目</h3>
+          <p class="job-meta">适合年级：大一至大三 · 周期：一学期</p>
+          <p>以团队形式完成一个从调研到落地的真实项目。即便没有薪资，这段经历也能提供可讲述的故事与可展示的成果，是大学毕业生求职的重要素材来源。</p>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" data-base="58">❤ 点赞 <span class="like-num">58</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card job-card" data-type="实习" data-keywords="前端 开发 技术 实习">
+          <span class="job-tag">实习</span>
+          <h3>前端开发实习生</h3>
+          <p class="job-meta">适合年级：大三 · 时长：6 个月以上</p>
+          <p>参与页面开发与组件维护，要求有可访问的作品链接。技术方向的大学生求职，作品比成绩单更有说服力，建议提前准备完整的个人项目仓库。</p>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" data-base="167">❤ 点赞 <span class="like-num">167</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的机会，请换一个关键词，例如"运营""实习""数据分析"。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="container">
+      <div class="band">
+        <h2 id="bandTitle" style="color:#fff;">校园到职场，需要被认真对待的四个数字</h2>
+        <div class="band-grid">
+          <div><strong>4</strong><span>学年完整规划周期</span></div>
+          <div><strong>2</strong><span>建议累积的对口实习</span></div>
+          <div><strong>3</strong><span>简历打磨轮次</span></div>
+          <div><strong>5</strong><span>面试复盘场次</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" aria-labelledby="resumeTitle">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">Resume · 简历与面试</p>
+        <h2 id="resumeTitle">大学生求职简历与面试的实战要点</h2>
+        <p>简历是敲门砖，面试是临门一脚。这两件事都有明确的方法论，练习到位后，大学生求职的成功率会显著提升。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>简历：每一行都要有信息量</h3>
+          <p>一页纸、结构清晰是基础。教育背景之外，把最相关的项目与实习放在前面。描述经历时避免"负责了……"这样的空话，改写为动作加结果：做了什么、解决什么问题、带来什么改变。数字不一定要大，但必须真实且可解释。</p>
+          <p style="color:var(--ink-soft);">投递前建议让同学或学长学姐通读一遍，重点检查岗位关键词是否自然出现，以及是否存在与目标岗位无关的信息。</p>
+        </article>
+        <article class="card">
+          <h3>面试：准备真实故事而非标准答案</h3>
+          <p>结构化面试看重你的思考过程。准备三到五个真实经历，覆盖团队协作、解决困难、承担压力与主动学习四类场景。回答时先给结论，再补充背景与细节，最后说明收获与反思。这样的回答既完整又不易跑题。</p>
+          <p style="color:var(--ink-soft);">每场面试结束后记录被问到的问题与自己的回答，两周后回看，进步会非常明显。</p>
+        </article>
+        <article class="card">
+          <h3>渠道：把信息源变成日常习惯</h3>
+          <p>校园招聘信息、企业官方账号、行业社群与导师推荐都是可靠来源。大学生为了求职，应建立固定的信息浏览节奏，每周固定时间整理新增岗位，避免错过 deadlines。同时注意区分招聘信息真伪，遇到收费要求应保持警惕。</p>
+        </article>
+        <article class="card">
+          <h3>复盘：把失败转化为下一次的准备</h3>
+          <p>被拒绝并不可怕，可怕的是不知道为什么。建议把每次结果记录下来：投递到面试的转化、面试到复试的表现、可能的知识缺口。重复出现的短板，就是下一步最该补的功课，也是大学毕业生求职中最容易被忽略的环节。</p>
+        </article>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="copyLinkBtn" style="border:none;">复制本页链接</button>
+        <button class="btn btn-ghost" id="submitBtn" style="color:var(--brand-dark);border-color:var(--brand);">投稿你的求职故事</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ · 常见问题</p>
+        <h2 id="faqTitle">大学生求职常见疑问解答</h2>
+        <p>以下是同学们在求职准备过程中最常问到的问题，点击展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>大一开始准备求职会不会太早？</summary>
+          <p>不早。大一阶段不需要投简历，而是通过社团、讲座与实践项目扩大对职业世界的认知。大学生为了求职，最有价值的投入是尽早获得真实反馈，避免大四时才发现方向不合。</p>
+        </details>
+        <details>
+          <summary>没有实习经历，简历还有竞争力吗？</summary>
+          <p>有。课程项目、竞赛、志愿服务与个人作品同样可以体现能力。关键是把它们写成有目标、有行动、有结果的故事，并尽量与目标岗位要求对应。先有一份能投递的简历，再通过小项目不断补充内容。</p>
+        </details>
+        <details>
+          <summary>跨专业求职需要做哪些准备？</summary>
+          <p>首先明确目标岗位的核心能力，然后通过实习、作品或系统学习补齐短板。大学毕业生求职跨专业时，需要准备好回答"为什么转方向"，用具体经历而不是兴趣口号来说明你的选择。</p>
+        </details>
+        <details>
+          <summary>秋招和春招有什么区别，应该怎么安排？</summary>
+          <p>秋招通常在毕业前一年秋季集中开启，岗位多、流程完整；春招偏向补录与中小规模招聘。建议应届生把重心放在秋招，同时保留心力应对春招机会，投递前做好企业与岗位的优先级排序。</p>
+        </details>
+        <details>
+          <summary>面试被问到缺点怎么回答？</summary>
+          <p>选择与岗位非核心要求相关、并且你正在改进的真实缺点。说明它曾带来的具体影响，再讲你采取的改进动作与目前的变化。这样的回答既诚实，也展示了自我认知与成长能力。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>职途启航</h3>
+        <p style="font-size:.9rem;">专注大学生求职与大学毕业生求职规划，提供职业方向探索、实习机会推荐、简历优化与面试技巧指导，陪伴每一位大学生为了求职做好充分准备。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#plan">大学四年求职规划</a></li>
+          <li><a href="#skills">求职核心能力</a></li>
+          <li><a href="#jobs">实习与校招机会</a></li>
+          <li><a href="#resume">简历与面试要点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用内容</h3>
+        <ul class="footer-list">
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#resume">简历撰写指南</a></li>
+          <li><a href="#plan">大三实习怎么找</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 职途启航 · 大学生求职规划平台</span>
+      <span>内容仅作求职规划参考，投递时请核验企业信息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="submitClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">投稿你的求职故事</h3>
+    <p style="color:var(--ink-soft);font-size:.94rem;">欢迎分享你在大学毕业生求职过程中的真实经验，包括实习收获、简历修改思路或面试复盘。审核通过后将在本站展示，帮助更多同学少走弯路。</p>
+    <label for="storyText" style="display:block;font-weight:700;margin:.6rem 0 .35rem;">故事内容</label>
+    <textarea id="storyText" rows="5" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.94rem;" placeholder="例如：我在大三暑假如何找到第一份对口实习……"></textarea>
+    <div style="margin-top:1rem;text-align:right;">
+      <button class="btn btn-primary" id="submitSend" style="border:none;">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var jobSearch = document.getElementById('jobSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#jobGrid .job-card');
+  var resultHint = document.getElementById('resultHint');
+  var noResult = document.getElementById('noResult');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = jobSearch.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var kwText = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var matchType = (currentType === 'all') || (type === currentType);
+      var matchKw = !kw || kwText.indexOf(kw) !== -1;
+      var show = matchType && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultHint.textContent = '共显示 ' + shown + ' 条机会';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  jobSearch.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentType = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var numEl = btn.querySelector('.like-num');
+    var base = parseInt(btn.getAttribute('data-base'), 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该机会' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('页面链接已复制，可分享给同学');
+      }, function(){
+        fallbackCopy(link);
+      });
+    } else {
+      fallbackCopy(link);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制，可分享给同学'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    submitModal.classList.add('open');
+    document.getElementById('storyText').focus();
+  });
+  document.getElementById('submitClose').addEventListener('click', function(){
+    submitModal.classList.remove('open');
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal){ submitModal.classList.remove('open'); }
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var text = document.getElementById('storyText').value.trim();
+    if(text.length < 10){
+      showToast('请至少填写 10 个字的故事内容');
+      return;
+    }
+    submitModal.classList.remove('open');
+    document.getElementById('storyText').value = '';
+    showToast('投稿已收到，审核通过后将展示');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ submitModal.classList.remove('open'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, { passive:true });
+})();
+</script>
+</body>
+</html>
